@@ -48,7 +48,7 @@ The game then uses only GL 2.0 core, FBO functions and `glClampColorARB`.
 Requirements: Bridgeplay is set up and the game is installed in Steam.
 
 ```sh
-git clone <this repo> ~/Documents/code/isaac-glshim   # or copy the folder
+git clone https://github.com/logixism/isaac-glshim ~/Documents/code/isaac-glshim
 cd ~/Documents/code/isaac-glshim
 ./install.sh
 ```
